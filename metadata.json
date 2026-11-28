@@ -1,0 +1,6 @@
+{
+  "name": "NesLite",
+  "description": "Minimalist, low-latency NES emulator with ROM file explorer, local save states, virtual gamepad, screen scaling, and input mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
